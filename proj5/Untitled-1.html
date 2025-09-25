@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header>
+        <div class="name">
+            Hussein's Portfolio
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#recommendations">Recommendations</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+   
+
+    
+    <section id="about">
+        <img src="images/download.png" alt="Profile Image" class="profile-img">
+        <h1><span class="name"></span>Welcome! I'm Hussein Alzoubi,</samp></h1>
+        <p>I'm a Software Engineering student at Altinbas University in Istanbul, Turkey. 
+            Proficient in Java, .NET C#, C++, and Python, I excel in developing innovative software solutions.
+             My skills include web technologies (HTML, CSS, JavaScript) and managing SQL (MySQL, PostgreSQL) and NoSQL (MongoDB) databases. 
+             I have developed a medical appointment system using .NET C# and designed university databases with MySQL. Passionate about artificial intelligence,
+             I am eager to apply my expertise in professional software development projects. Connect with me to explore opportunities
+              in software engineering, web development, database management, and AI.</p>
+    </section>
+
+    <!-- Task 4: Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <div class="skill">
+                <img src="html-logo.png" alt="HTML Logo">
+                <span>HTML</span>
+            </div>
+            <div class="skill">
+                <img src="css-logo.png" alt="CSS Logo">
+                <span>CSS</span>
+            </div>
+            <!-- Add more skills here -->
+        </div>
+    </section>
+
+    <!-- Task 5: Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project">
+            <h3>Project 1</h3>
+            <p>Description of Project 1.</p>
+        </div>
+        <div class="project">
+            <h3>Project 2</h3>
+            <p>Description of Project 2.</p>
+        </div>
+        <div class="project">
+            <h3>Project 3</h3>
+            <p>Description of Project 3.</p>
+        </div>
+    </section>
+
+    <!-- Task 6 & 7: Recommendations Section -->
+    <section id="recommendations">
+        <h2>Recommendations</h2>
+        <div id="recommendation-list">
+            <div class="recommendation">
+                <p>Recommendation 1</p>
+            </div>
+            <div class="recommendation">
+                <p>Recommendation 2</p>
+            </div>
+            <div class="recommendation">
+                <p>Recommendation 3</p>
+            </div>
+        </div>
+        <button onclick="addRecommendation()">Add Recommendation</button>
+    </section>
+
+    <!-- Task 8: Home Icon -->
+    <a href="#" class="home-icon">
+        <img src="home-icon.png" alt="Home Icon">
+    </a>
+
+    <!-- Task 9: Pop-up Confirmation -->
+    <div id="popup" class="popup">
+        <p>Recommendation submitted successfully!</p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

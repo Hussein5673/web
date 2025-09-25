@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>first page</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+  </head>
+  <body>
+    <h1>test1</h1>
+    <nav>
+      <div class="menu">
+        <a href="#" onclick="goToSection(event, 'Section1')">Home</a> | 
+        <a href="about.html">About</a> |
+        <a href="register.html">Register</a> |
+        <a href="#">Sign in</a>
+      </div>
+    </nav>
+
+    <audio controls>
+      <source src="video/you.mp3" type="audio/mpeg" />
+    </audio>
+
+    <p>this is the first test</p>
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/IBM_logo.svg/440px-IBM_logo.svg.png"
+      alt="IBM Logo"
+      width="300"
+      height="300"
+    /><br />
+    <a href="https://www.ibm.com" target="_blank">IBM</a><br />
+    <a href="#">Top of Page</a><br />
+
+    <div>
+      <h1>This is a heading in a div element</h1>
+      <p>This is some text in a div element.</p>
+    </div>
+
+    <section>
+      <h1 id="Section1">Section 1</h1>
+      <p>This is text related to section 1.</p>
+    </section>
+    <section>
+      <h1>Section 2</h1>
+      <p>This is some text related to section 2.</p>
+    </section>
+
+    <a href="#section">Link to section</a>
+
+    <h1 id="section">Section</h1>
+    <ul>
+      <li>This is a bullet point</li>
+      <li>The items in this list have no particular order</li>
+      <li>Each item will appear as a bullet, rather than a number</li>
+    </ul>
+    
+    <ol>
+      <li>This is an ordered list</li>
+      <li>The items in this list have a particular order</li>
+      <li>Each item will be numbered, starting from 1</li>
+      <li>This is the fourth point in the list</li>
+    </ol>
+
+    <figure>
+      <img src="images/IDSNlogo.png" width="300" height="300" />
+      <figcaption>IBM Developer Skills Network Logo</figcaption>
+    </figure>
+
+    <table>
+      <tr>
+        <th>Heading 1</th>
+        <th>Heading 2</th>
+        <th>Heading 3</th>
+      </tr>
+      <tr>
+        <td>H1 - Data Item 1</td>
+        <td>H2 - Data Item 1</td>
+        <td>H3 - Data Item 1</td>
+      </tr>
+      <tr>
+        <td>H1 - Data Item 2</td>
+        <td>H2 - Data Item 2</td>
+        <td>H3 - Data Item 2</td>
+      </tr>
+      <tr>
+        <td>H1 - Data Item 3</td>
+        <td>H2 - Data Item 3</td>
+        <td>H3 - Data Item 3</td>
+      </tr>
+    </table>
+    <img src="images/Simple.png" alt="Simple Logo" width="500" height="300" />
+
+    <form>
+      <fieldset name="personal_details"> 
+        <legend>Personal Details</legend>
+        <label for="fname">First name:</label>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">Last name:</label>
+        <input type="text" id="lname" name="lname"><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"><br>
+      </fieldset>
+      <br>
+      <fieldset name="professional_details"> 
+        <legend>Professional Details</legend>
+        <label for="occupation">Occupation:</label>
+        <input type="text" id="occupation" name="occupation"><br>
+        <label for="company">Company:</label>
+        <input type="text" id="company" name="company"><br>
+        <label for="start">Start Date:</label>
+        <input type="date" id="start" name="start"><br>
+        <label for="end">End Date:</label>
+        <input type="date" id="end" name="end"><br>
+      </fieldset>
+      <br>
+      <input type="submit" value="Submit" onclick="openYouTube(event)">
+    </form>
+
+    
+     <script src="function hello() {.js" defer></script>
+  </body>
+</html>

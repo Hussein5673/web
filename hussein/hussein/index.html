@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hussein Alzoubi - Portfolio</title>
+  <link rel="stylesheet" media="screen" href="css/style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+  <div id="home">
+    <div class="profile_name">
+      Hussein Alzoubi
+      <div class="contact_info">
+        <img src="images/envelope.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
+      hussein.20033@gmail.com
+    </div>
+    <div style="clear:both;"></div>
+    <div class="contact_info">
+      <img src="images/phone.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
+      +905525679718
+    </div>
+    </div>
+    <div class="topdiv">
+      <a class="topmenu" href="#about-me">About Me</a>
+      <a class="topmenu" href="#skills">Skills</a>
+      <a class="topmenu" href="#certifications">certifications</a>
+      <a class="topmenu" href="#projects">Projects</a>
+      <a class="topmenu" href="#recommendations">Recommendations</a>
+      
+
+    </div>
+  </div>    
+</nav>
+
+
+
+
+<!-- particles.js container -->
+<div id="particles-js"></div>
+
+<!-- scripts -->
+<script src="../particles.js"></script>
+<script src="js/app.js"></script>
+
+<!-- stats.js -->
+<script src="js/lib/stats.js"></script>
+<script>
+  var count_particles, stats, update;
+  stats = new Stats;
+  stats.setMode(0);
+  stats.domElement.style.position = 'absolute';
+  stats.domElement.style.left = '0px';
+  stats.domElement.style.top = '0px';
+  document.body.appendChild(stats.domElement);
+  count_particles = document.querySelector('.js-count-particles');
+  update = function() {
+    stats.begin();
+    stats.end();
+    if (window.pJSDom[0].pJS.particles && window.pJSDom[0].pJS.particles.array) {
+      count_particles.innerText = window.pJSDom[0].pJS.particles.array.length;
+    }
+    requestAnimationFrame(update);
+  };
+  requestAnimationFrame(update);
+</script>
+
+ <!-- About Me -->
+ <section id="about-me" class="container">
+      
+
+  <div>
+    <div id="about-me">
+      <h1 id="typing-text"></h1>
+    </div>
+      <p>
+        I'm a Software Engineering student at Altinbas University in Istanbul, Turkey. Proficient in Java, .NET C#, C++, and Python, I excel in developing innovative software solutions. My skills include web technologies (HTML, CSS, JavaScript) and managing SQL (MySQL, PostgreSQL) and NoSQL (MongoDB) databases. I have developed a medical appointment system using .NET C# and designed university databases with MySQL. Passionate about artificial intelligence, I am eager to apply my expertise in professional software development projects. Connect with me to explore opportunities in software engineering, web development, database management, and AI. 
+      </p>
+  </div>
+</section>
+          
+<!-- Skills -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div style="clear:both;"></div>
+
+  <div class="all_skills">
+    <div class="skill">
+      <img src="images/html5.png"/>
+      <h6>HTML</h6>
+      
+    </div>  
+
+    <div class="skill">
+      <img src="images/CSS3.png"/>
+      <h6>CSS3</h6>
+      
+    </div>
+
+    <div class="skill">
+      <img src="images/js.jpeg"/>
+      <h6>JavaScript</h6>
+      
+    </div>  
+
+    <div class="skill">
+      <img src="images/java.png"/>
+      <h6>java</h6>
+      
+    </div>
+    
+    <div class="skill">
+      <img src="images/download.jfif"/>
+      <h6>Python</h6>
+      
+    </div>
+
+    <div class="skill">
+      <img src="images/download.png"/>
+      <h6>.net framework</h6>
+      
+    </div>
+
+    <div class="skill">
+      <img src="images/download (1).png"/>
+      <h6>c#</h6>
+      
+    </div>
+
+  </div>
+</section>
+      
+
+<!-- Certifications -->
+<section id="certifications">
+  <div class="certification-section-header">
+    <h2>Certifications</h2>
+    
+  </div>
+
+  <div class="all_certifications">
+    <div class="certification">
+      <h3>Introduction to Web Development with HTML, CSS, JavaScript</h3>
+      <strong>IBM</strong>
+      <ul>
+        <li>Acquired fundamental skills in front-end development using HTML, CSS, and JavaScript.</li>
+        <li>Learned to create responsive layouts and user-friendly navigation.</li>
+        <li>Gained experience with dynamic content and event handling.</li>
+      </ul>
+    </div>
+
+    <div class="certification">
+      <h3>Getting Started with Git and GitHub</h3>
+      <strong>IBM</strong>
+      <ul>
+        <li>Mastered version control fundamentals including branching, commits, and merging.</li>
+        <li>Utilized GitHub for open-source collaboration and repository management.</li>
+        <li>Practiced Git workflows: forking, pull requests, and conflict resolution.</li>
+        <li>Collaborated using Git tools to ensure organized codebases.</li>
+      </ul>
+    </div>
+
+    <div class="certification">
+      <h3>Crash Course on Python</h3>
+      <strong>Google • 2024</strong>
+      <ul>
+        <li>Built solid understanding of Python syntax, control flow, and data structures.</li>
+        <li>Wrote efficient Python code for automation and problem-solving.</li>
+        <li>Applied Python tools for data manipulation and analysis.</li>
+      </ul>
+    </div>
+
+    <div class="certification">
+      <h3>Generative AI: Prompt Engineering Basics</h3>
+      <strong>IBM • 2024</strong>
+      <ul>
+        <li>Learned the foundations of prompt engineering for generative AI.</li>
+        <li>Practiced techniques for crafting effective AI prompts.</li>
+        <li>Explored real-world applications of generative AI content.</li>
+      </ul>
+    </div>
+
+    <div class="certification">
+      <h3>Introduction to Cloud Computing</h3>
+      <strong>IBM • 2024</strong>
+      <ul>
+        <li>Understood cloud concepts, including IaaS, PaaS, and SaaS models.</li>
+        <li>Learned virtualization, cloud infrastructure, and business benefits.</li>
+        <li>Reviewed major platforms and practical use cases.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Projects -->
+<section class="projects" id="projects">
+  <h2>
+    Projects
+  </h2>
+  <div style="clear:both;"></div>
+
+    <div id="projects-container" class="projects-container">
+      <div class="project-card">
+        <h3>Medical Appointment System</h3>
+        <ul>
+          <li>Developed a comprehensive medical appointment system using .NET C# to streamline patient scheduling and management.</li>
+        </ul>
+      </div>
+      
+      <div class="project-card">
+        <h3>University Databases</h3>
+        <ul>
+          <li>Designed and managed university databases using MySQL, ensuring data integrity and efficient querying.</li>
+        </ul>
+      </div>
+</div>
+</section>
+<div style="clear:both;"></div>
+
+<!-- Recommendations -->
+<section id="recommendations">
+  <h2>Recommendations</h2>
+  <div style="clear:both;"></div>
+  <div class="all_recommendations" id="all_recommendations">
+    <div class="recommendation">
+      <span>&#8220;</span>
+      Hussein is an exceptional professional who brings a wealth of knowledge and expertise to every project. His ability to tackle complex challenges with a strategic approach and innovative solutions is truly impressive. He is also a fantastic team player who motivates others to achieve their best.
+      <span>&#8221;</span>
+    </div>
+    <div class="recommendation">
+      <span>&#8220;</span>
+      Working with Hussein has been a great experience. His deep understanding of his field and his commitment to excellence are evident in all his work. Hussein is always willing to go above and beyond to ensure success and is an asset to any team.
+      <span>&#8221;</span>
+    </div>
+    <div class="recommendation">
+      <span>&#8220;</span>
+      Hussein's professionalism and dedication make him stand out in his field. He approaches every task with a high level of expertise and a positive attitude. His contributions have been invaluable, and he is someone I would highly recommend for any future endeavors.
+      <span>&#8221;</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- Recommendation Form -->
+<section id="contact">
+  <div class="flex_center">
+    <fieldset>
+      <legend class="introduction">Leave a Recommendation</legend>          
+      <input type="text" placeholder="Name (Optional)"> <br/>
+      <textarea id="new_recommendation" cols="500" rows="10" placeholder="Message"></textarea>
+      <div class="flex_center">
+        <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
+      </div>
+    </fieldset>
+  </div>
+</section>
+
+<div class="iconbutton">
+  <a href="#home">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63px">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+    </svg>
+    
+  </a>
+</div>
+
+<div class="popup" id="popup" class="flex_center">
+  <img src="images/checkmark--outline.svg"/>
+  <h3>Thanks for leaving a recommendation</h3>
+  <button onclick="showPopup(false)">Ok</button>
+</div>
+
+
+</body>
+</html>

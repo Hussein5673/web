@@ -1,0 +1,243 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #080072; /* Dark purple background */
+    color: white;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.name {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+
+.contact-info p {
+    margin: 0 15px 0 0;
+}
+
+.contact-info img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 50px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+/* Task 3: About Me Section */
+#about {
+    display: flex;
+    align-items: center;
+    margin: 40px 0;
+    padding: 20px;
+    text-align: left;
+}
+
+#about .profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+#about .text-content {
+    max-width: 600px;
+}
+
+#about h1 {
+    font-size: 48px; /* Increase font size to 48px */
+    color: #5a2d82;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#about p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.wave-emoji {
+    font-size: 1.5em;
+}
+
+
+/* Task 4: Skills Section */
+#skills {
+    margin: 40px 0;
+}
+
+#skills h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 15px;
+    text-align: center;
+}
+
+.skill img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.skill span {
+    font-size: 16px;
+}
+
+/* Task 5: Projects Section */
+#projects {
+    margin: 40px 0;
+}
+
+#projects h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.project {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.project h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.project p {
+    font-size: 16px;
+}
+
+/* Task 6 & 7: Recommendations Section */
+#recommendations {
+    margin: 40px 0;
+}
+
+#recommendations h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.recommendation {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+#recommendations button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#recommendations button:hover {
+    background-color: #555;
+}
+
+/* Task 8: Home Icon */
+.home-icon img {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    cursor: pointer;
+}
+
+/* Task 9: Pop-up Confirmation */
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    z-index: 10;
+    text-align: center;
+}
+
+.popup p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.popup button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.popup button:hover {
+    background-color: #555;
+}

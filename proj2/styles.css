@@ -1,0 +1,167 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #3366cc;
+  font-size: 24px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+/* Navigation Styles */
+nav .menu {
+  background-color: #c29e00;
+  padding: 10px;
+  text-align: center;
+}
+
+nav .menu a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 10px 20px;
+  display: inline-flex;
+}
+
+nav .menu a:hover {
+  background-color: #000000;
+  border-radius: 10px;
+}
+
+/* Section and Div Styles */
+section, div {
+  padding: 20px;
+  background-color: white;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Styles */
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Table Styles */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #333;
+  color: white;
+}
+
+td {
+  background-color: #f9f9f9;
+}
+
+/* List Styles */
+ul, ol {
+  margin: 20px auto;
+  padding: 0;
+  max-width: 800px;
+  list-style-position: inside;
+}
+
+li {
+  margin: 10px 0;
+}
+
+/* Form Styles */
+form {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+fieldset {
+  margin-bottom: 20px;
+  padding: 25px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 11px;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+input[type="submit"] {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #555;
+}
+
+/* Audio Styles */
+audio {
+  display: block;
+  margin: 20px auto;
+}
+
+/* Miscellaneous */
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+figure {
+  margin: 20px auto;
+  text-align: center;
+}
+
+figcaption {
+  font-size: 0.9em;
+  color: #666;
+}

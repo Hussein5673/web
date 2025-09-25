@@ -1,0 +1,63 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 200vh;
+    margin: 0;
+}
+
+.mandiv {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    margin: auto; /* Center the calculator vertically */
+}
+
+h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+input[type="number"],
+input[type="range"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+footer {
+    margin-top: auto;
+    font-size: 14px;
+    color: #777;
+    text-align: center;
+    padding: 10px 0;
+    background-color: #f4f4f4;
+    width: 100%;
+    border-top: 1px solid #ccc;
+}
+
+#rate_val {
+    font-weight: bold;
+    margin-left: 10px;
+}
